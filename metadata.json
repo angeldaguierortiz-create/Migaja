@@ -1,0 +1,6 @@
+{
+  "name": "Migaja",
+  "description": "Desserts Factory — Costeo de recetas, escalador de tandas, almacén y caja en USD y Bs. para emprendedores de repostería.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

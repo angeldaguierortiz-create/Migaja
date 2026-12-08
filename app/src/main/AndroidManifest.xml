@@ -24,6 +24,14 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Firma digital interna invisible de autoría -->
+        <meta-data
+            android:name="com.migaja.CREATOR_NAME"
+            android:value="Angel Daguier Ortiz" />
+        <meta-data
+            android:name="com.migaja.CREATOR_EMAIL"
+            android:value="angel.daguier.ortiz@gmail.com" />
     </application>
 
 </manifest>
